@@ -2,6 +2,8 @@
 .Rhistory
 .RData
 .Rproj.user/
+.Renviron
+data/raw/
 
 # OS clutter
 .DS_Store
